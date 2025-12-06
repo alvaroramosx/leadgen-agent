@@ -23,7 +23,7 @@ env/
 Thumbs.db
 
 # Project data and outputs
-data/*
+# data/*
 
 # Config sensible
 config.yaml
